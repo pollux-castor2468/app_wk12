@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "wk4-picture",
+    "slug": "wk4",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "58b8cb2e-0781-4a73-886d-fe265f52454e"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/58b8cb2e-0781-4a73-886d-fe265f52454e"
+    },
+    "android": {},
+    "ios": {}
+  }
+}
